@@ -32,7 +32,7 @@ Background in oil & gas automation (SCADA systems, PLCs, industrial control syst
 
 ## Featured Projects
 
-All projects emphasize real-world data integration (no simulated sources) and production-grade Foundry test coverage.
+Projects use measured datasets or explicitly labeled simulations, with documented assumptions and validation.
 
 ### 🏘️ HomeInv Protocol 
 Decentralized REIT on zkSync Era bridging global liquidity and South African spatial justice. 
