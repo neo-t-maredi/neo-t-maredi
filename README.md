@@ -1,3 +1,5 @@
+![Energy systems, industrial software and RWA](assets/energy-banner.jpg)
+
 # Hi, I'm Neo 👋
 
 **Experienced Automation Specialist in Energy → Building DeFi Protocols**
