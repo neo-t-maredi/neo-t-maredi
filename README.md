@@ -5,7 +5,7 @@
 
 **Experienced Automation Specialist in Energy → Building DeFi Protocols**
 
-Background in oil & gas automation (SCADA systems, PLCs, industrial control systems) at major facilities in Saudi Arabia. Bridging energy sector expertise with blockchain to build protocols for real-world asset tokenization.
+Background in oil & gas automation (SCADA systems, PLCs, industrial control systems) at major facilities in Saudi Arabia. Bridging energy sector expertise to build protocols for hardened resilient systems.
 
 ## Tech Stack
 
