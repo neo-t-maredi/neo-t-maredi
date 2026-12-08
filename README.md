@@ -1,4 +1,5 @@
-![Energy systems, industrial software and RWA](assets/energy-banner.jpg)
+![Energy systems, industrial software and RWA] <img width="1536" height="512" alt="github-industrial-banner" src="https://github.com/user-attachments/assets/0df5a11d-230a-4c77-9b9b-59d426da41bc" />
+
 
 # Hi, I'm Neo 👋
 
